@@ -1,0 +1,1 @@
+Built by Lexifina's lucaselaw scripts: fetch.py reads the Administration judiciaire's yearly zips on data.public.lu, the administrative courts' PDFs listed on justice.public.lu, and the Cour constitutionnelle arrêts in the Journal officiel; build.py writes one file and one commit per decision in date order and leaves out protected cases.

@@ -1,0 +1,9 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of the Grand Duchy of Luxembourg, taken from the source named in each file and commit (`Source:`):
+
+- Judicial courts (Cour de cassation, Cour d'appel, Conseil supérieur de la sécurité sociale, tribunaux d'arrondissement, justices de paix): the Administration judiciaire's datasets on data.public.lu, published under Creative Commons Attribution-NoDerivatives 4.0 (CC BY-ND 4.0, https://creativecommons.org/licenses/by-nd/4.0/). Attribution: Administration judiciaire du Grand-Duché de Luxembourg, data.public.lu. The texts are reproduced unchanged apart from conversion of the published file to plain text; the official source for national case law remains the portal https://justice.public.lu/fr/jurisprudence.html. The pseudonymised documents have informative value only; the original decision alone is authentic.
+- Administrative courts (Tribunal administratif, Cour administrative): decisions published by the courts at https://ja.public.lu and listed on justice.public.lu.
+- Cour constitutionnelle: arrêts published in the Journal officiel du Grand-Duché de Luxembourg (legilux.public.lu, data.legilux.public.lu), whose content may be reused freely with the source named.
+
+Under Luxembourg's copyright law (loi du 18 avril 2001 sur les droits d'auteur), official acts of the authorities are not protected by copyright. Lexifina publishes the decisions unchanged, for free, non-commercial public access, with the source named, and leaves out protected matters (see README).
